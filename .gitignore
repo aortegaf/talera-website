@@ -20,3 +20,7 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# AI assistant instructions — local dev use only
+AGENTS.md
+CLAUDE.md
